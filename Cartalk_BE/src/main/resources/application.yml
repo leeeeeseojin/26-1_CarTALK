@@ -3,9 +3,9 @@ spring:
     name: Cartalk
 
   datasource:
-    url: jdbc:postgresql://aws-1-ap-southeast-1.pooler.supabase.com:6543/postgres?sslmode=require
-    username: postgres.mjeookkdidoazupgfvrs
-    password: RhdtjfdlQ2026
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
     driver-class-name: org.postgresql.Driver
 
     hikari:
